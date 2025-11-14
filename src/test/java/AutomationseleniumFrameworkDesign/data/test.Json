@@ -2,7 +2,7 @@
 	{
 	"email":"oprahul@gmail.com",
 	"password":"Vajju@123",
-	"product" :"IPHONE 13 PRO"		
+	"product" :"ADIDAS ORIGINAL"
 	
 	},
 	
@@ -10,11 +10,19 @@
 
 		"email":"ninja121@gmail.com",
 		"password":"Vajju@123",
-		"product" :"QWERTY"	
+		"product" :"ZARA COAT 3"
 
 	
+	},
+
+	{
+
+		"email":"ninja121@gmail.com",
+		"password":"Vajju@123",
+		"product" :"IPHONE 13 PRO"
+
+
 	}
-	
-	
-	
+
+
 ]

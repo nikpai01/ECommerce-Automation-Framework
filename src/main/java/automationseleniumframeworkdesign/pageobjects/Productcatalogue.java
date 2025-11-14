@@ -49,10 +49,19 @@ public class Productcatalogue extends abstractComponent {
 
 	public void addToCart(String productname) {
 		WebElement prod = getProductByName(productname);
+
+		if (prod == null) {
+			System.out.println("Product not found: " + productname);
+			System.out.println("Available products:");
+			getProductList().forEach(product -> {
+				System.out.println(" - " + product.findElement(cartproductlist).getText());
+			});
+			throw new RuntimeException("Product '" + productname + "' not found on the page");
+		}
+
 		prod.findElement(cartproduct).click();
 		waitForElementToAppear(toastmessage);
 		waitForElementToDisappear(DisappearElement);
-
 	}
 
 }
